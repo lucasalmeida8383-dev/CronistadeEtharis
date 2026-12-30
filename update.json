@@ -1,7 +1,7 @@
 {
   "schema": "cronista-update-v1",
-  "version": "1.3.4",
-  "source": "releases/1.3.4/Cronista.cs",
-  "sha256": "82fced86470f9ba45a87de4c6da3d3f4c91c2769839059e68662bfa98cef70e1",
-  "notes": "Interface simplificada: removidos os atalhos específicos de Bürach e de continuação. Importação de pacotes, edição em massa, exclusão e publicação continuam disponíveis. A aba Exportar canais atende qualquer tipo de conteúdo."
+  "version": "1.3.5",
+  "source": "releases/1.3.5/Cronista.cs",
+  "sha256": "5ca4fd1ec50b3202720d2e98a0d82b9da5cf55b3d55a963007f5f7b7aca0b1a0",
+  "notes": "Interface reorganizada: menu lateral escuro, cabeçalho compacto com estado da conexão e janela de configurações isolada. O token deixou de aparecer na tela principal; se estiver salvo, a conexão é automática. Ações de publicação, exportação, edição e atualização foram preservadas."
 }
