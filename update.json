@@ -1,7 +1,7 @@
 {
   "schema": "cronista-update-v1",
-  "version": "1.3.6",
-  "source": "releases/1.3.6/Cronista.cs",
-  "sha256": "3e04f15668d6f185eb564ebb14ea27891e00f0bf91391b38d1307d5b75460f2b",
-  "notes": "Painel de atividades removido da tela principal, liberando toda a altura útil. Diagnóstico mantido localmente em arquivo; erros de importação aparecem em janela de aviso. Indicador de conexão ajustado para não ficar cortado."
+  "version": "1.3.7",
+  "source": "releases/1.3.7/Cronista.cs",
+  "sha256": "39b26a2530308756aca9aad605a28e1dd07f244556b9cc97f4297e3ebc723b7c",
+  "notes": "Inclui a interface sem painel de atividades da versão 1.3.6. Consulta de atualização com URL única para reduzir respostas desatualizadas do cache e exibição da versão encontrada no GitHub."
 }
