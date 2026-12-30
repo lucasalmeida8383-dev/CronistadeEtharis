@@ -1,7 +1,7 @@
 {
   "schema": "cronista-update-v1",
-  "version": "1.3.3",
-  "source": "releases/1.3.3/Cronista.cs",
-  "sha256": "3b25c2ca16391d92fd47c2ff75de7248b061d80ba24612109a1fc167aef0c4f4",
-  "notes": "Teste do atualizador após remover o campo não utilizado. O código preserva token, configurações e publicações."
+  "version": "1.3.4",
+  "source": "releases/1.3.4/Cronista.cs",
+  "sha256": "82fced86470f9ba45a87de4c6da3d3f4c91c2769839059e68662bfa98cef70e1",
+  "notes": "Interface simplificada: removidos os atalhos específicos de Bürach e de continuação. Importação de pacotes, edição em massa, exclusão e publicação continuam disponíveis. A aba Exportar canais atende qualquer tipo de conteúdo."
 }
