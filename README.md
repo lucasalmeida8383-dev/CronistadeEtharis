@@ -11,4 +11,4 @@ Utilitário Windows para gerenciar publicações de um bot Discord: exportaçõe
 
 **Não envie credenciais, IDs de servidores privados, pacotes de campanha, imagens, configurações ou tokens para este repositório.** O código não contém esses dados. Proteja o acesso de escrita ao repositório, pois o aplicativo confia neste canal de atualização. O SHA-256 verifica integridade; não é assinatura de autoria independente.
 
-Versão inicial do atualizador: 1.3.0. A versão 1.3.1 permite testar o fluxo de atualização da interface.
+Versão inicial revisada do atualizador: 1.3.2. A versão 1.3.3 permite testar o fluxo de atualização da interface. As versões 1.3.0 e 1.3.1 foram substituídas após um aviso de compilação no instalador.
