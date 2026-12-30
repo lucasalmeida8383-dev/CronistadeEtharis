@@ -1,0 +1,7 @@
+{
+  "schema": "cronista-update-v1",
+  "version": "1.3.1",
+  "source": "releases/1.3.1/Cronista.cs",
+  "sha256": "39c12382b6710b0ece72953ee1520d03865a053af1b573075bf07b735ca41144",
+  "notes": "Primeiro teste do atualizador integrado. O canal de atualizações fica identificado na aba Atualizações; configuração, token e publicações permanecem intactos."
+}
