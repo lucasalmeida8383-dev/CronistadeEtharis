@@ -1,7 +1,7 @@
 {
   "schema": "cronista-update-v1",
-  "version": "1.3.8",
-  "source": "releases/1.3.8/Cronista.cs",
-  "sha256": "17fc6aaa24dade3d54dff62f2fa0636f29acbc44d36d2ff4ae37977218f6bb74",
-  "notes": "Pacotes completos agora aceitam imagens incorporadas diretamente no JSON, sem canal de origem. O importador verifica formato, referências e SHA-256 e continua aceitando imagens existentes no Discord. Os comandos e o botão de importação são os mesmos."
+  "version": "1.3.9",
+  "source": "releases/1.3.9/Cronista.cs",
+  "sha256": "6970cba109cd4fb9220d91330222fb211945d4926c72d9061230db23be4ef449",
+  "notes": "O botão Atualizar canais foi movido para o cabeçalho como Sincronizar. Atualiza canais, categorias e as mensagens já carregadas no gerenciamento, preservando as seleções válidas sem reiniciar o Cronista. Nenhuma publicação é modificada."
 }
