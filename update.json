@@ -1,7 +1,7 @@
 {
   "schema": "cronista-update-v1",
-  "version": "1.3.5",
-  "source": "releases/1.3.5/Cronista.cs",
-  "sha256": "5ca4fd1ec50b3202720d2e98a0d82b9da5cf55b3d55a963007f5f7b7aca0b1a0",
-  "notes": "Interface reorganizada: menu lateral escuro, cabeçalho compacto com estado da conexão e janela de configurações isolada. O token deixou de aparecer na tela principal; se estiver salvo, a conexão é automática. Ações de publicação, exportação, edição e atualização foram preservadas."
+  "version": "1.3.6",
+  "source": "releases/1.3.6/Cronista.cs",
+  "sha256": "3e04f15668d6f185eb564ebb14ea27891e00f0bf91391b38d1307d5b75460f2b",
+  "notes": "Painel de atividades removido da tela principal, liberando toda a altura útil. Diagnóstico mantido localmente em arquivo; erros de importação aparecem em janela de aviso. Indicador de conexão ajustado para não ficar cortado."
 }
