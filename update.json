@@ -1,7 +1,7 @@
 {
   "schema": "cronista-update-v1",
-  "version": "1.3.11",
-  "source": "releases/1.3.11/Cronista.cs",
-  "sha256": "e31144e10e249963786f4f73ba0a5425a2302df540b246a6fa281c5078b52d78",
-  "notes": "Corrige a atualização em massa de textos quando o Discord altera o tamanho ou os bytes de capas e anexos. Mantém os anexos publicados, o sumário e os IDs; confere a estrutura, nomes e posição das imagens, sem baixá-las novamente. A confirmação informa que nenhum anexo será substituído. Melhora a orientação da edição individual."
+  "version": "1.3.12",
+  "source": "releases/1.3.12/Cronista.cs",
+  "sha256": "da116655bf651bcd2b17b07fc8bf11d8766b7fbcbcadbdefd937a84ce34834bb",
+  "notes": "Fluxo de edição mais intuitivo: em Gerenciar publicações, selecione o canal e clique em Atualizar com pacote. Escolha o JSON ali mesmo, revise a comparação antes/depois e confirme. Não é necessário carregar mensagens nem abrir a aba Publicar compêndio. A seleção de pacotes para publicação fica independente. Preserva o sumário, anexos, IDs e a segurança da atualização textual."
 }
