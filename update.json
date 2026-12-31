@@ -1,7 +1,7 @@
 {
   "schema": "cronista-update-v1",
-  "version": "1.3.12",
-  "source": "releases/1.3.12/Cronista.cs",
-  "sha256": "da116655bf651bcd2b17b07fc8bf11d8766b7fbcbcadbdefd937a84ce34834bb",
-  "notes": "Fluxo de edição mais intuitivo: em Gerenciar publicações, selecione o canal e clique em Atualizar com pacote. Escolha o JSON ali mesmo, revise a comparação antes/depois e confirme. Não é necessário carregar mensagens nem abrir a aba Publicar compêndio. A seleção de pacotes para publicação fica independente. Preserva o sumário, anexos, IDs e a segurança da atualização textual."
+  "version": "1.3.13",
+  "source": "releases/1.3.13/Cronista.cs",
+  "sha256": "13a7441f66a8dcb23bac6e990077bcb39c91a2e8133028b56d3189c59d72bcdc",
+  "notes": "Rolagens automáticas sem prefixo: abra Configurações > Rolagens automáticas, ative e escolha os canais. Exemplos: 1d20+5, 4d6kh3, 2d8+1d6 e 1d20 vantagem/desvantagem. O app precisa permanecer aberto e o Message Content Intent habilitado. A função fica desligada até você autorizar os canais; não altera publicações nem tokens."
 }
