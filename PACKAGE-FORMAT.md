@@ -13,6 +13,6 @@ Em `sections[].images`, referencie a imagem usando `asset_id` e `filename`. Por 
 
 Caso só existam imagens incorporadas, `source_channel_id` pode ser omitido. Para imagens que já estejam no Discord, use a referência anterior (`source_message_id` e `filename`), com `source_channel_id` no pacote.
 
-Limites locais: 64 MB para o JSON; 24 MB por imagem e 40 MB de imagens incorporadas por pacote. O Discord pode impor limites menores. O importador valida referências, assinatura de formato e hash antes de publicar. A atualização de um compêndio existente preserva os anexos e recusa arquivos incorporados que não coincidam com as imagens publicadas.
+Limites locais: 64 MB para o JSON; 24 MB por imagem e 40 MB de imagens incorporadas por pacote. O Discord pode impor limites menores. O importador valida referências, assinatura de formato e hash antes de publicar. A partir da versão 1.3.11, a atualização de um compêndio existente é exclusivamente textual e preserva os anexos já publicados. Confere a mesma estrutura, posição e nome dos anexos, mas não compara seus bytes nem bloqueia divergências de tamanho. A revisão informa isso explicitamente. Alterações de imagem no pacote não substituem imagens do Discord; a validação de assinatura e hash na importação do pacote permanece.
 
 O repositório público contém apenas código e documentação. Pacotes, arquivos reais, credenciais e IDs privados devem permanecer fora dele.
