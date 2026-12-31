@@ -391,7 +391,8 @@ namespace CronistaEtharis
                 // A second Cronista on this PC must not roll the same messages during an updater restart.
                 while(!stopping.IsCancellationRequested&&lease==null){
                     try{Directory.CreateDirectory(LocalVault.Dir);lease=File.Open(Path.Combine(LocalVault.Dir,"dice.listener.lock"),FileMode.OpenOrCreate,FileAccess.ReadWrite,FileShare.None);}
-                    catch(IOException){Report("Aguardando outra instância do Cronista terminar.");await Task.Delay(5000,stopping.Token);}
+                    catch(IOException){Report("Aguardando outra instância do Cronista terminar.");}
+                    if(lease==null)await Task.Delay(5000,stopping.Token);
                 }
                 int backoff=5;
                 while(!stopping.IsCancellationRequested){
@@ -995,7 +996,7 @@ namespace CronistaEtharis
                 layout.RowStyles.Add(new RowStyle(SizeType.Absolute,40));layout.RowStyles.Add(new RowStyle(SizeType.Absolute,64));layout.RowStyles.Add(new RowStyle(SizeType.Absolute,44));
                 layout.RowStyles.Add(new RowStyle(SizeType.Percent,100));layout.RowStyles.Add(new RowStyle(SizeType.Absolute,48));
                 var title=MakeLabel("Rolagens automáticas",new Font("Georgia",16F,FontStyle.Bold),gold);layout.Controls.Add(title,0,0);
-                var info=MakeLabel("Digite 1d20+5, 2d6 ou 1d20+5 vantagem diretamente no Discord.\\nO Cronista responde somente nos canais marcados e enquanto estiver aberto.",Font,muted);
+                var info=MakeLabel("Digite 1d20+5, 2d6 ou 1d20+5 vantagem diretamente no Discord.\nO Cronista responde somente nos canais marcados e enquanto estiver aberto.",Font,muted);
                 info.AutoSize=false;info.Dock=DockStyle.Fill;layout.Controls.Add(info,0,1);
                 var on=new CheckBox{Text="Ativar o Cronista como bot de dados",Checked=diceConfig.Enabled,ForeColor=fg,AutoSize=true};
                 var select=new CheckedListBox{Dock=DockStyle.Fill,CheckOnClick=true};StyleList(select);
